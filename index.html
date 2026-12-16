@@ -3,21 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi biografia</title>
+    <title>Document</title>
 </head>
 <body>
-    <h1>Misael Carbonell Saintilus</h1>
-    <h2>Mi historia</h2>
-    <p>Hola mi nombres es misael tengo 17 años naci en santo Domingo y me gusta programar<br>y mis metas es llegar a ganar mucho dinero en un futuro sin matarme trabajando y tambien ayudar a mi madre.</p>
-    <h2>Mis habilidades</h2>
-    <ul>
-        <li>Exigente</li>
-        <li>Creativo</li>
-        <li>Sincero</li>
-        <li>Humilde</li>
-        <li>Resiliente</li>
-    </ul>
-    <hr>
-    <smmall>@ 2026 Misael Carbonell Saintilus</smmall>
+   <h1>INFOTEP</h1>
+   <form method="post" action="/send/">
+    <h3>Fecha</h3>
+    <input type="number">
+    <input type="number">
+    <input type="number">
+    <br><br>
+   <fieldset>
+        <legend> DATOS DE SERVICIO:</legend>
+    <form method="post" action="/send/">
+    <p>SERVICIO/CURSO SOLICITADO  <input type="text"> </p>
+    <p>HORARIO DISPONIBLE: </p>
+    <input type="checkbox" ><label>MAÑANA</label>
+    <input type="checkbox" ><label>TARDE</label>
+    <input type="checkbox" ><label>NOCHE</label>
+    <input type="checkbox" ><label>SABADO</label>
+    <input type="checkbox" ><label>DOMINGO</label>
+    </form>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>DATOS PERSONALES :</legend>
+        <form method="post" action="/send/">
+            <p>APELLIDOS <input type="text" placeholder="Coloque sus apellidos"></p>
+            <p>NOMBRES  <input type="text" placeholder="Coloque sus nombres"></p>
+            <p>CEDULA/PASAPORTE  <input type="number" placeholder="Coloque su cedula/pasaporte"></p>
+            <p>SEXO:</p><label>M</label><input type="radio"><label>F</label><input type="radio">
+            <p>ESTADO CIVIL: </p>
+            <input type="checkbox" ><label>SOLTERO/A</label>
+            <input type="checkbox" ><label>CASADO/A</label>
+            <input type="checkbox" ><label>DIVORCIADO/A</label>
+            <input type="checkbox" ><label>UNION LIBRE</label>
+            <p>DIRECCION  <input type="text"></p>
+            <p>PROVINCIA  <input type="text"></p>
+            <p>CIUDAD  <input type="text"></p>
+            <p>MUNICIPIO  <input type="text"></p>
+            <p>SECTOR/BARRIO <input type="text"></p>
+            <p>TELEFONOS:</p>
+            <label>RESIDENCIAL</label> <input type="text"> <label>MOVIL</label> <input type="text"> <label>OTRO</label> <input type="text">
+            <p>FECHA DE NACIMIENTO  <input type="date"></p>
+            <p>EDAD <input type="number"></p>
+            <p>LUGAR DE NACIMIENTO <input type="text"></p>
+            <p>CORREO ELECTRONICO <input type="email"></p>
+            <p>ES USTED UNA PERSONA DISCAPASITADA?</p>
+            <label>SI</label><input type="radio"><label>NO</label><input type="radio">
+            <p>EN CASO DE QUE USTED HAYA SELECCIONADO LA OPCION SI, ESPECIFIQUE CUAL:</p>
+            <input type="checkbox" ><label>AUDITIVA</label>
+            <input type="checkbox" ><label>MOTRIZ</label>
+            <input type="checkbox" ><label>VISUAL</label>
+            <input type="checkbox" ><label>INTELECTUAL</label>
+         </form>
+    </fieldset>
+   <br>
+   <fieldset>
+   <legend>DATOS EDUCACIONALES:</legend>
+   <form method="post" action="/send/">
+    <p>ESTUDIAS EN LA ACTUALIDAD?</p>
+    <label>SI</label><input type="radio"><label>NO</label><input type="radio">
+    <p>SI SELECIONASTE SI ESPEFICIQUE EN QUE HORARIO ESTUDIA  <input type="text"></p>
+    <p>NIVEL DE EDUCACION:(MARCAR EL ULTIMO CURSO APROPIADO EN LA ESCUELA FORMAL)</p>
+    <p>SABER LEER Y ESCRIBIR<input type="checkbox"></p>
+    <p>EDUCACION BASICA<input type="checkbox">                 <label>GRADO</label><input type="text"></p>
+    <p>EDUCACION MEDIA<input type="checkbox">                  <label>GRADO</label><input type="text"></p>
+    <p>UNIVERSIDAD INCOMPLETO<input type="checkbox">                  <label>NIVEL</label><input type="text"> <label>CARRERA</label><input type="text"></p>
+    <p>UNIVERSIDAD COMPLETO<input type="checkbox">                  <label>PROFESION</label><input type="text"> 
+
+   </fieldset>
+   <br>
+   <fieldset>
+    <legend>DATOS LABORALES:</legend>
+    <p>SITUACION LABORAL: </p>
+    <input type="checkbox" ><label>EMPLEADO</label>
+    <input type="checkbox" ><label>DESEMPLEADO</label>
+    <input type="checkbox" ><label>BUSCANDO PRIMER EMPLEO</label>
+    <input type="checkbox" ><label>TRABAJADOR POR CUENTA PROPIA</label>
+    <input type="checkbox" ><label>JORNALERO(CHIRIPERO)</label>
+    <input type="checkbox" ><label>TRABAJADOR DE EMPRESA FAMILIAR</label>
+    <h2>SOLO RELLENAR SI ES EMPLEADO:</h2>
+    <P>NOMBRE DE LA EMPRESA  <input type="text"> </p>
+    <p>TELEFONO DE LA EMPRESA  <input type="number"> </p>
+    <P>OCUPACION O PUESTO QUE USTED DESEMPEÑA ACTUALMENTE:  <input type="text"> </p>
+    <P>HORARIO DE TRABAJADOR <input type="text"> </p>
+    <P>ACTIVIDAD PRINCIPAL DE LA EMPRESA <input type="text"> </p>   
+   </fieldset>
+   <br>
+   <fieldset>
+    <legend>INFORMACIONES IMPORTANTES</legend>
+    <p>
+        Todos los solicitantes deben anexar foto copias de:<br>cedula de identidad y electoral o pasaporte, documentacion que avale nivel de escolaridad(siempre que el programa de formacion exija escolaridad de Bvo. En adelante).<br>
+        <br>Solicitantes remitidos por empresas:<br>
+        Debe anexar constancia de trabajo de la empresa donde labora.
+        <br><br>Solicitantes del servicio de evaluacion/certificacion:<br>Deben presentar constancias de experiencia de trabajo en la ocupacion a evaluar.
+    </p>
+    <form action="post" method="/send/">
+        <input type="text" placeholder="COLOQUE SU FIRMA AQUI">
+        <input type="text" placeholder="FIRMA DEL PERSONAL">
+        <p>RECIBIDO POR:</p><input type="text">
+        <p>FECHA</p><input type="date">
+        <p>PERSONA RESPONSABLE</p><input type="text">
+        <p>GERENCIA REGIONAL</p><input type="text">
+        <p>CENTRO, EMPRESA O INSTITUCIÓN</p><input type="text">
+    </form>
+   </fieldset>
 </body>
 </html>
